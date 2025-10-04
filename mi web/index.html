@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inversiones W&J - Servicios de Acabados</title>
+  <style>
+    :root {
+      --color-principal: #0056b3; /* Azul principal */
+      --color-secundario: #007bff; /* Azul claro */
+      --color-terciario: #25d366; /* Verde WhatsApp */
+      --color-texto: #333;
+      --color-fondo: #f8f8f8;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--color-fondo);
+      color: var(--color-texto);
+    }
+
+    header {
+      background: var(--color-principal);
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: var(--color-secundario);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--color-terciario);
+      padding: 12px 25px;
+      border-radius: 50px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin: 10px;
+    }
+
+    .btn:hover {
+      background: #1e8449;
+    }
+
+    .btn-catalogo {
+      background: #ff9800; /* Naranja */
+    }
+
+    .btn-catalogo:hover {
+      background: #e68900;
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Estilos de galería */
+    .galeria {
+      padding: 40px;
+      background: #fff;
+    }
+
+    .galeria h2 {
+      text-align: center;
+      color: var(--color-principal);
+      margin-bottom: 20px;
+    }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .galeria-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .galeria-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: var(--color-principal);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Botón flotante de WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      z-index: 100;
+    }
+
+    .whatsapp-float i {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Inversiones W&J</h1>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Transformamos tus espacios</h1>
+    <p>Especialistas en acabados de calidad y confianza</p>
+    <a href="https://wa.me/51907281602?text=%C2%A1Hola!%20Podr%C3%ADa%20darme%20m%C3%A1s%20informaci%C3%B3n%20de%20sus%20servicios%2C%20por%20favor." class="btn" target="_blank">
+      Escríbenos por WhatsApp
+    </a>
+    <a href="catalogo.pdf" class="btn btn-catalogo" target="_blank">
+      📂 Descargar Catálogo
+    </a>
+  </section>
+
+  <section id="servicios" class="servicios">
+    <div class="card">
+      <h3>Pintura</h3>
+      <p>Colores vibrantes y duraderos para tu hogar o negocio.</p>
+    </div>
+    <div class="card">
+      <h3>Muebles de melamina y madera</h3>
+      <p>Diseños personalizados con materiales resistentes y de calidad.</p>
+    </div>
+    <div class="card">
+      <h3>Enchapados</h3>
+      <p>Acabados modernos y resistentes en mayólica o porcelanato.</p>
+    </div>
+    <div class="card">
+      <h3>Puertas de madera</h3>
+      <p>Fabricación e instalación con acabados profesionales.</p>
+    </div>
+  </section>
+
+  <!-- Nueva sección de galería -->
+  <section id="galeria" class="galeria">
+    <h2>Galería de Proyectos</h2>
+    <div class="galeria-grid">
+      <img src="img/proyecto1.jpg" alt="Proyecto 1">
+      <img src="img/proyecto2.jpg" alt="Proyecto 2">
+      <img src="img/proyecto3.jpg" alt="Proyecto 3">
+      <img src="img/proyecto4.jpg" alt="Proyecto 4">
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p>📞 WhatsApp: +51 907 281 602</p>
+    <p>✉️ Email: jems39662@gmail.com</p>
+    <p>&copy; 2025 Inversiones W&J - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/51907281602?text=%C2%A1Hola!%20Podr%C3%ADa%20darme%20m%C3%A1s%20informaci%C3%B3n%20de%20sus%20servicios%2C%20por%20favor." 
+     class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+</html>
+
